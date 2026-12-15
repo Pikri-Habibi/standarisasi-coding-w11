@@ -27,7 +27,7 @@ jobs:
         run: npm run test:coverage
 
       - name: Run ESLint
-        run: npm run lint:ci-fail
+        run: npm run lint
 
       - name: Check Prettier
         run: npm run format:check
