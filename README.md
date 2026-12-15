@@ -32,6 +32,42 @@ Shopping Cart adalah aplikasi sederhana berbasis JavaScript untuk mengelola kera
 - Prettier
 - GitHub Actions
 
+## Automasi CI/CD
+
+### Pre-commit Hook
+
+Proyek menggunakan Husky dan lint-staged untuk menjalankan pemeriksaan otomatis sebelum commit.
+
+- Prettier: merapikan format kode.
+- ESLint: memeriksa kualitas kode.
+- Jest: menjalankan unit test.
+
+### GitHub Actions
+
+GitHub Actions menjalankan pemeriksaan otomatis ketika terjadi push ke branch `main` atau Pull Request menuju `main`.
+
+Pemeriksaan meliputi:
+
+- Unit test dan code coverage.
+- ESLint.
+- Prettier.
+
+### Coverage Threshold
+
+Batas minimum code coverage ditetapkan sebesar 80% untuk:
+
+- Statements
+- Branches
+- Functions
+- Lines
+
+### Branch Protection
+
+Branch `main` dilindungi menggunakan Branch Protection Rule dengan ketentuan:
+
+- Perubahan harus melalui Pull Request.
+- Status check `test` harus berhasil sebelum merge.
+
 ## Pengujian
 
 Terdapat 20 unit test dengan pendekatan AAA:
